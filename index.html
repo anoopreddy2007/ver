@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Vercel App</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+    .card {
+      text-align: center;
+      padding: 48px;
+      max-width: 600px;
+    }
+    h1 { font-size: 48px; margin: 0 0 16px; }
+    p { color: #cbd5e1; font-size: 18px; line-height: 1.6; }
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 8px;
+      background: white;
+      color: #0f172a;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Hello, Vercel! 🚀</h1>
+    <p>This is a simple static website ready to deploy from GitHub.</p>
+    <button onclick="document.querySelector('p').textContent='It works! Your Vercel deployment is live.'">
+      Test Website
+    </button>
+  </main>
+</body>
+</html>
